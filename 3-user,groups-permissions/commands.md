@@ -46,3 +46,31 @@ sudo userdel -r labuser               # delete user and home directory
 sudo groupmod -n newgroup labgroup    # rename group
 sudo groupdel newgroup                # delete group
 ```
+## Important Files and Directories
+- `/etc/passwd` : user account information
+- `/etc/group` : group information
+- `/etc/shadow` : password hashes
+- `/home/username` : user's home directory
+- `/etc/skel` : default files copied to new home directories
+- `/etc/login.defs` : default account settings
+- `/etc/sudoers` : sudo rules (edit with `visudo`)
+
+## More User Commands
+```bash
+sudo useradd -m -s /bin/bash -G sudo labuser   # create a user with sudo access
+sudo usermod -d /home/newdir -m labuser        # move home directory
+sudo usermod -l newname labuser                # rename user
+sudo usermod -g labgroup labuser               # change primary group
+sudo passwd -l labuser                         # lock password
+sudo passwd -u labuser                         # unlock password
+```
+
+## More Group Commands
+```bash
+sudo groupadd -g 1500 devgroup        # create group with a specific GID
+sudo groupmod -g 1600 devgroup        # change GID
+sudo gpasswd devgroup                 # set group password
+sudo gpasswd -d labuser devgroup      # remove user from group
+getent group                          # list all groups
+newgrp devgroup                       # switch current group
+```
