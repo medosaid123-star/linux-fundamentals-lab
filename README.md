@@ -16,12 +16,15 @@ It will grow to include technical notes, command-line examples, practical exerci
 
 ## Planned Structure
 ```
+
 linux-fundamentals-lab/
 ├── README.md
-├── 01-Linux-File-System/
-│   └── README.md
-├── 02-File-Management/
-│   └── commands.md
+├── 00-Introduction/
+├── 01-File-System/
+├── 02-Users-Permissions/
+├── 03-Bash-Scripting/
+├── 04-Text-Processing/
+├── 05-Networking-Administration/
 └── screenshots/
 ```
 
